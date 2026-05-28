@@ -1,0 +1,145 @@
+.container{
+    width: 1800px;
+    padding: 0px;
+    margin: 0px auto;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Đẩy ul về phía trái */
+    align-items: center; /* Căn giữa theo chiều dọc */
+}
+header span {
+    color: rgb(255, 174, 0);
+}
+header ul {
+    margin-right: 50px;
+    display: flex; /* Sử dụng flexbox */
+    justify-content: center; /* Căn giữa theo chiều dọc */
+    align-items: flex-start; /* Căn sang trái */
+    float: none; /* Không sử dụng float nữa */
+}
+header li {
+    display: inline;
+    border: 1px solid rgb(137, 137, 137);
+    padding: 5px;
+    border-radius: 15px;
+    margin: 0px 10px;
+
+}
+header a {
+    text-decoration: none;
+    color: black;
+}
+nav {
+    width: 100%;
+    background: linear-gradient(180deg, rgb(113, 133, 0),rgb(255, 204, 0));
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    margin: 0px 150px;
+}
+
+nav li {
+    display: inline;
+    align-items: center;
+    padding: 10px;
+    margin: 5px;
+}
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+}
+section{
+    margin-top: 20px;
+    float: left;
+    margin-left: 50px;
+    width: 59%;
+}
+aside{
+    float: left;
+    width: 33%;
+}
+.anh1{
+    float: left;
+    width: 533px;
+}
+.anh2{
+    float: left;
+    width: 245px;
+    margin: 0px 50px;
+}
+.anh345{
+    clear: both;
+    width: 100%;
+}
+.anh3{
+    float: left;
+    width: 338px;
+}
+.anh4{
+    float: left;
+    width: 338px;
+    margin: 0px 10px;
+}
+.anh5{
+    float: left;
+    width: 338px;
+}
+.anh6{
+    width: 100%;
+    clear: both;
+    border-bottom: 1px solid black;
+    border-top: none;
+
+}
+.anh6 img{
+    float: left;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.infor{
+    margin-left: 10px;
+    float: left;
+    width: 500px;
+}
+.anhnho img{
+    float: left;
+    margin-bottom: 20px;
+}
+.infor1{
+    width: 500px;
+}
+.anhnho2{
+    margin-top: 10px;
+    clear: both;
+}
+.anhnho2 img{
+   
+    float: left;
+}
+footer{
+    clear: both;
+    width: 100%;
+    height: 300px;
+    border: 1px solid rgb(255, 255, 255);
+}
+address{
+    display: flex;
+    width: 100%;
+    height: 200px;
+    border: 1px solid black;
+    background-color: rgb(0, 0, 0);
+    margin-top: 50px;
+    color: aliceblue;
+}
+address table {
+    margin-left: 500px;
+}
+address th , td{
+    padding: 0px 50px;
+}
